@@ -3,6 +3,23 @@
     <channel>
         <title>Tuck</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Thu, 03 Dec 2026 11:25:34 +0200</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>What's new in Tuck 1.2.0</h3><ul>
+<li>Privacy Report: Settings › Privacy shows what Tuck kept out of your history this week, such as passwords, keys and ignored apps. Only counts are kept.</li>
+<li>Text in images: search screenshots and copied images by the words in them. Read on your Mac, never sent anywhere.</li>
+<li>Clean links: tracking tags like utm_source and fbclid are removed from links you copy.</li>
+<li>Search by day: type today, yesterday, a weekday, week or month, alone or with other words, like "slack yesterday".</li>
+<li>Day headings in the list: Today, Yesterday and earlier days.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ranbd4/tuck-updates/releases/download/v1.2.0/Tuck_1.2.0.dmg" length="2517502" type="application/octet-stream" sparkle:edSignature="bEv2TD6ispzD1m1DcAlQRKOJ5pZ5wJgP1i9jlOyhPi/5fE9/uhO+aE+9HeuP68QiS3sm4N6siLNZq2YG7lJJBw=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Thu, 19 Nov 2026 00:15:41 -0500</pubDate>
             <sparkle:version>6</sparkle:version>
@@ -33,19 +50,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ranbd4/tuck-updates/releases/download/v1.0.4/Tuck_1.0.4.dmg" length="2217571" type="application/octet-stream" sparkle:edSignature="PWB3MaSqwIhNG7qp7HJWkUfFunT/wkybC4NojxougDLhUWk5hj6wjBbq8RxId5ZcHS37itjulMCRXwNnsNK0Ag=="/>
-        </item>
-        <item>
-            <title>1.0.3</title>
-            <pubDate>Thu, 12 Nov 2026 18:56:35 -0500</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>What's new in Tuck 1.0.3</h3><ul>
-<li>Tuck now opens automatically when you log in (turn it off in Settings › General)</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ranbd4/tuck-updates/releases/download/v1.0.3/Tuck_1.0.3.dmg" length="1658669" type="application/octet-stream" sparkle:edSignature="4xgBqV0wmGMWr9LmYW3e1Jx9ZQijNifHPGBRKMBnpnv/ppp2/h201aSyIU/Jv99MjT6Hm2O6rajSfH+VRdUcDQ=="/>
         </item>
     </channel>
 </rss>
